@@ -1,0 +1,11 @@
+Raw rows: 1,425,778 from 1758 fetches (2026-10-19 18:36:39+00:00 to 2026-12-08 18:37:03+00:00)
+Stations: 8,175; fuel types: ['B10', 'B7_PREMIUM', 'B7_STANDARD', 'E10', 'E5', 'HVO']
+Rows with unparseable price or timestamp: 0
+Price records: 257,473, of which actual price changes: 256,797
+  out of range (80-300p): 32
+  jumps over 20p: 506
+  median reporting lag (min, changes after scraper start): 21.55
+Daily panel rows: 1,725,441
+  stale (> 14 days since update): 438,719
+  station missing from your feed (days after scraper start): 186,784
+  E10 > B7 by more than 5p: 1,006
